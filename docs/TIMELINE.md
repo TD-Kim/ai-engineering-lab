@@ -201,3 +201,13 @@
 
 - `docs/notes/2026-11-27.md` (추가)
 - 메모: 
+
+## 2026-11-30
+
+### 23:24 — 2026. 11. 30. fastAPI 구축
+
+- `docs/HANDOFF.md` (수정)
+- `docs/notes/2026-11-30.md` (추가)
+- `python_ai_server/src/ai_server/api/main.py` (추가)
+  - 새로 작성: `QueryRequest`, `QueryResponse`, `fake_retrieve`, `health`, `rag_query`
+- 메모: 

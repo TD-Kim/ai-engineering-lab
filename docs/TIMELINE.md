@@ -210,4 +210,4 @@
 - `docs/notes/2026-11-30.md` (추가)
 - `python_ai_server/src/ai_server/api/main.py` (추가)
   - 새로 작성: `QueryRequest`, `QueryResponse`, `fake_retrieve`, `health`, `rag_query`
-- 메모: 
+- 메모: 실험을 보류하고 서비스 뼈대 1번을 만들었다. FastAPI 구조(데코레이터·pydantic 설계도·422), `requests`를 쓰면 `async def`가 아니라 `def`인 이유, Ollama 이름에 묶이지 않는 응답 모양(`input_tokens` 등)을 배웠고, 가짜 검색 + Ollama로 답이 끝까지 이어졌다(150 토큰, 약 2.2초). `CITE_RE` 버그는 HANDOFF에 기록해 보류. 다음: 2.2초 내역·GPU 확인, `-> QueryResponse` 누락 확인, 뼈대 2번(Spring Boot 호출). (노트: docs/notes/2026-11-30.md)
